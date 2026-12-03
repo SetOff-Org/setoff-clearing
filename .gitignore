@@ -1,3 +1,5 @@
 /setoff
 /setoff.exe
 data/
+__pycache__/
+*.pyc
